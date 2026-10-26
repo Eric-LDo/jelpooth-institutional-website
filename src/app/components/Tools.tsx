@@ -14,11 +14,13 @@ const Tools = ({ id, image, name, url }: Tool) => {
             key={id}
             style={{ transform: `scale(${scale})` }}
         >
-            <img
-                src={url}
-                alt={image}
-                className='h-10 w-10 rounded-full'
-            />
+            <div className='h-10 w-10 rounded-full flex justify-center items-center'>
+                <img
+                    src={url}
+                    alt={image}
+                    className='h-8 w-8'
+                />
+            </div>
             <h3 className='text-2xl'>{name}</h3>
         </div>
     );

@@ -8,13 +8,13 @@ export default function AboutUs(){
             
             <section>
                 <div className="h-60 bg-[url('/assets/images/aboutus_bg.jpg')] bg-cover bg-center bg-fixed flex items-center justify-center rounded-[25px] m-2">
-                    <div className="bg-black opacity-80 p-5 h-full w-full rounded-[25px]">
+                    <div className="bg-[#00000055]  p-5 h-full w-full rounded-[25px]">
                         <h1 className="text-white text-4xl font-bold flex items-center justify-center h-full">Sobre Nós</h1>
                     </div>
                 </div>
             </section>
 
-            <section className="min-h-60 w-full m-2 flex bg-black flex-col md:flex-row gap-8 justify-between items-center py-8">
+            <section className="min-h-60 w-full m-2 flex dark:bg-black flex-col md:flex-row gap-8 justify-between items-center py-8">
                 <div className="flex-1">
                     <h1 className="text-2xl font-bold mb-4 flex flex-row">
                         Sobre a
@@ -36,13 +36,13 @@ export default function AboutUs(){
             </section>
 
             <Motion>
-                <section className="w-full p-2 pr-5">
-                    <div className="flex flex-col md:flex-row gap-8 items-center">
+                <section className="w-full p-2 pr-5 light:bg-blue-300">
+                    <div className="flex flex-col md:flex-row  items-center ">
                 
-                            <div className="w-full md:w-1/2 h-84 bg-[url('/assets/images/aboutus_mission.jpg')] bg-cover bg-center rounded-[25px] relative">
-                                <div className="absolute inset-0 bg-[#000000a8] flex flex-col items-center justify-center rounded-[25px] md:hidden">
-                                    <h1 className="text-white text-2xl font-bold">Nossa Missão</h1>
-                                    <p className="text-justify">
+                            <div className="w-full md:w-1/2 md:h-84 bg-[url('/assets/images/aboutus_mission.jpg')] bg-cover bg-center rounded-[25px] relative gap-5 h-auto">
+                                <div className=" inset-0 bg-[#000000a8] flex flex-col items-center justify-center rounded-[25px] md:hidden ">
+                                    <h1 className="text-white text-2xl font-bold my-5">Nossa Missão</h1>
+                                    <p className="text-justify text-white m-5">
                                     Tudo começou com uma ideia simples: usar a tecnologia não apenas como ferramenta, mas como ponte para o crescimento.
                                     <br/>
                                     Vimos empresas incríveis travadas por processos manuais, equipes sobrecarregadas e oportunidades perdidas por falta de presença digital. Foi aí que entendemos nosso propósito: transformar tecnologia em resultado real.
